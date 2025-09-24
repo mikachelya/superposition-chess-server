@@ -20,7 +20,6 @@
 			{
 				"name": "ROOM_QUEUE",
 				"class_name": "RoomQueue",
-				// "script_name": "room-queue-worker" 
 			}
 		]
 	},
